@@ -9,16 +9,16 @@ Simplify Tool
 [[https://github.com/eungyukm/Reality-Capture/blob/main/Docs/Wiki/Simplify/Simplify_02.png]]       
 
 03. Simplify 모습      
- - 5.8M         
-[[https://github.com/eungyukm/Reality-Capture/blob/main/Docs/Wiki/Simplify/Simplify_03.png]]           
- - 999.4k
-[[https://github.com/eungyukm/Reality-Capture/blob/main/Docs/Wiki/Simplify/Simplify_04.png]]           
- - 800k     
-[[https://github.com/eungyukm/Reality-Capture/blob/main/Docs/Wiki/Simplify/Simplify_05.png]]           
- - 500k     
-[[https://github.com/eungyukm/Reality-Capture/blob/main/Docs/Wiki/Simplify/Simplify_06.png]]           
- - 100k
-[[https://github.com/eungyukm/Reality-Capture/blob/main/Docs/Wiki/Simplify/Simplify_07.png]]           
+ - 5.8M            
+[[https://github.com/eungyukm/Reality-Capture/blob/main/Docs/Wiki/Simplify/Simplify_03.png]]            
+ - 999.4k        
+[[https://github.com/eungyukm/Reality-Capture/blob/main/Docs/Wiki/Simplify/Simplify_04.png]]            
+ - 800k       
+[[https://github.com/eungyukm/Reality-Capture/blob/main/Docs/Wiki/Simplify/Simplify_05.png]]            
+ - 500k        
+[[https://github.com/eungyukm/Reality-Capture/blob/main/Docs/Wiki/Simplify/Simplify_06.png]]            
+ - 100k      
+[[https://github.com/eungyukm/Reality-Capture/blob/main/Docs/Wiki/Simplify/Simplify_07.png]]            
 
 Reference
 ============    

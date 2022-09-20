@@ -1,5 +1,3 @@
-Reconstruction 사진을 3D로 변환
-==============================           
 01. Reconstruction이란?        
  - 정렬된 사진을 메쉬로 변환하는 과정을 Reconstruction이라고 합니다.         
 

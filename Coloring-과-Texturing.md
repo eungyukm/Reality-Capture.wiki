@@ -11,7 +11,8 @@ Coloring 과 Texturing
 [[https://github.com/eungyukm/Reality-Capture/blob/main/Docs/Wiki/Coloring_Texturing/Coloring_Texturing_01.png]]        
 
 04. Texture 과정    
- - Mesh Model에서 Texture를 선택하면 아래와 같이 변화 됩니다.    
+ - Mesh Model에서 Texture를 선택하면 아래와 같이 변화 됩니다.      
+[[https://github.com/eungyukm/Reality-Capture/blob/main/Docs/Wiki/Coloring_Texturing/Coloring_Texturing_03.png]]        
 [[https://github.com/eungyukm/Reality-Capture/blob/main/Docs/Wiki/Coloring_Texturing/Coloring_Texturing_02.png]]        
 
 Reference

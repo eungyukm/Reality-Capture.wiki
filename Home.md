@@ -8,3 +8,4 @@
 06. Reconstruction 사진을 3D로 변환
 07. Simplify Tool
 08. Editing Mesh 정리
+09. Coloring과 Texturing

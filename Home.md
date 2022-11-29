@@ -6,3 +6,4 @@
 04. 간단한 리얼리티캡쳐 모델링 변환
 05. Alignment Images
 06. Reconstruction 사진을 3D로 변환
+07. Simplify Tool

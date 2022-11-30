@@ -11,3 +11,4 @@
 09. Coloring과 Texturing
 10. Export Model
 11. 3d 스캔 오류 1
+13. 스캔 모델 최적화

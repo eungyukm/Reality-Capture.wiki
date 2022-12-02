@@ -10,5 +10,6 @@
 08. Editing Mesh 정리
 09. Coloring과 Texturing
 10. Export Model
-11. 3d 스캔 오류 1
+11. 3d 스캔 오류 1      
+12. 3d 스캔 오류 2
 13. 스캔 모델 최적화
